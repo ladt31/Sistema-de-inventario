@@ -1,0 +1,14 @@
+# No entra en la imagen del sistema
+.git
+.vscode
+.env
+.env.*
+tests
+docker-compose.yml
+Dockerfile
+.dockerignore
+*.rar
+*.zip
+*.tar
+**/__pycache__
+**/.htaccess

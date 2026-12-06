@@ -1,0 +1,387 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Title (Modelo Entidad-Relación) /CreationDate (D:20261206032137) >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 10681 >>
+stream
+0.118 0.227 0.541 rg 0.00 537.28 841.89 58.00 re f
+0.961 0.769 0.000 rg 0.00 534.28 841.89 3.00 re f
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 36.00 565.28 Td (Sistema de gestión de farmacia · ER en tablas) Tj ET
+BT 1.000 1.000 1.000 rg /F2 13.00 Tf 650.59 565.28 Td (Modelo Entidad-Relación) Tj ET
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 750.86 550.28 Td (Esquema v18) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 36.00 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 40.00 501.48 Td (ENTIDADES NÚCLEO) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 40.00 478.68 Td (11) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 191.58 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 195.58 501.48 Td (ENTIDADES SOPORTE) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 195.58 478.68 Td (9) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 347.16 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 351.16 501.48 Td (RELACIONES) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 351.16 478.68 Td (17) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 502.73 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 506.73 501.48 Td (FK REALES) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 506.73 478.68 Td (8) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 658.31 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 662.31 501.48 Td (TABLAS TOTALES) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 662.31 478.68 Td (27) Tj ET
+0.859 0.918 0.996 rg 36.00 433.28 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 433.28 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 441.25 Td (1. Entidades del núcleo \(catálogo, inventario y ventas\)) Tj ET
+0.118 0.227 0.541 rg 36.00 409.63 769.89 17.65 re f
+BT 1.000 1.000 1.000 rg /F2 7.50 Tf 40.00 415.83 Td (Entidad) Tj ET
+BT 1.000 1.000 1.000 rg /F2 7.50 Tf 144.99 415.83 Td (Atributos \(PK = primaria · FK = foránea · UK = único\)) Tj ET
+BT 1.000 1.000 1.000 rg /F2 7.50 Tf 589.92 415.83 Td (Descripción) Tj ET
+1.000 1.000 1.000 rg 36.00 394.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 399.50 Td (ROL) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 399.50 Td (rol_id PK · rol_administrador · rol_visitante · rol_agregador) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 399.50 Td (Flags de permiso; una fila por usuario) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 394.63 m 805.89 394.63 l S
+0.945 0.961 0.976 rg 36.00 379.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 384.50 Td (USUARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 384.50 Td (usuario_id PK · nombre · usuario UK · clave \(bcrypt\) · email · activo · rol_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 384.50 Td (Cuentas del personal) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 379.63 m 805.89 379.63 l S
+1.000 1.000 1.000 rg 36.00 364.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 369.50 Td (CATEGORIA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 369.50 Td (categoria_id PK · nombre · iva_tipo · categoria_activo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 369.50 Td (Clasificación \(se deshabilita, no se borra\)) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 364.63 m 805.89 364.63 l S
+0.945 0.961 0.976 rg 36.00 349.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 354.50 Td (PRODUCTOR) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 354.50 Td (productor_id PK · nombre · email · teléfono · activo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 354.50 Td (Laboratorios / proveedores) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 349.63 m 805.89 349.63 l S
+1.000 1.000 1.000 rg 36.00 334.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 339.50 Td (PRODUCTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 339.50 Td (producto_id PK · codigo UK · nombre · precio · stock · stock_min/max · activo · baja_motivo · categoria_id FK · productor_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 339.50 Td (Ficha del medicamento) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 334.63 m 805.89 334.63 l S
+0.945 0.961 0.976 rg 36.00 319.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 324.50 Td (PRODUCTO_LOTE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 324.50 Td (lote_id PK · codigo · vencimiento · cantidad_inicial · cantidad_actual · ubicacion · activo · producto_id FK · departamento_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 324.50 Td (Inventario real por lote y lugar) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 319.63 m 805.89 319.63 l S
+1.000 1.000 1.000 rg 36.00 304.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 309.50 Td (DEPARTAMENTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 309.50 Td (departamento_id PK · codigo UK · nombre · activo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 309.50 Td (Estantes / puntos de exhibición) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 304.63 m 805.89 304.63 l S
+0.945 0.961 0.976 rg 36.00 289.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 294.50 Td (VENTA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 294.50 Td (venta_id PK · codigo_venta · fecha · total_usd · total_bs · tasa_cambio · estado · usuario_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 294.50 Td (Cabecera de la venta) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 289.63 m 805.89 289.63 l S
+1.000 1.000 1.000 rg 36.00 274.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 279.50 Td (VENTA_DETALLE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 279.50 Td (detalle_id PK · cantidad · precio_unitario · subtotal · venta_id FK · producto_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 279.50 Td (Líneas de la venta) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 274.63 m 805.89 274.63 l S
+0.945 0.961 0.976 rg 36.00 259.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 264.50 Td (VENTA_PAGO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 264.50 Td (pago_id PK · metodo FK · monto · referencia · venta_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 264.50 Td (Pagos mixtos de una venta) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 259.63 m 805.89 259.63 l S
+1.000 1.000 1.000 rg 36.00 244.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 249.50 Td (METODO_PAGO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 144.99 249.50 Td (metodo_codigo PK · nombre · moneda · es_efectivo · activo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 249.50 Td (Formas de pago configurables) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 244.63 m 805.89 244.63 l S
+0.859 0.918 0.996 rg 36.00 208.63 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 208.63 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 216.61 Td (2. Relaciones del núcleo \(cardinalidades\)) Tj ET
+0.118 0.227 0.541 rg 36.00 182.63 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 189.65 Td (Origen) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 167.62 189.65 Td (Card.) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 204.98 189.65 Td (Destino) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 344.96 189.65 Td (Significado) Tj ET
+1.000 1.000 1.000 rg 36.00 165.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 171.15 Td (ROL) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 171.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 171.15 Td (USUARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 171.15 Td (Un rol define los permisos de muchos usuarios) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 165.63 m 805.89 165.63 l S
+0.945 0.961 0.976 rg 36.00 148.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 154.15 Td (CATEGORIA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 154.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 154.15 Td (PRODUCTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 154.15 Td (Una categoría clasifica muchos medicamentos) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 148.63 m 805.89 148.63 l S
+1.000 1.000 1.000 rg 36.00 131.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 137.15 Td (PRODUCTOR) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 137.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 137.15 Td (PRODUCTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 137.15 Td (Un productor fabrica muchos medicamentos) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 131.63 m 805.89 131.63 l S
+0.945 0.961 0.976 rg 36.00 114.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 120.15 Td (PRODUCTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 120.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 120.15 Td (PRODUCTO_LOTE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 120.15 Td (Un medicamento tiene muchos lotes) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 114.63 m 805.89 114.63 l S
+1.000 1.000 1.000 rg 36.00 97.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 103.15 Td (DEPARTAMENTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 103.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 103.15 Td (PRODUCTO_LOTE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 103.15 Td (Un departamento ubica muchos lotes) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 97.63 m 805.89 97.63 l S
+0.945 0.961 0.976 rg 36.00 80.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 86.15 Td (USUARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 86.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 86.15 Td (VENTA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 86.15 Td (Un usuario registra muchas ventas) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 80.63 m 805.89 80.63 l S
+1.000 1.000 1.000 rg 36.00 63.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 69.15 Td (VENTA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 69.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 69.15 Td (VENTA_DETALLE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 69.15 Td (Una venta tiene una o más líneas) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 63.63 m 805.89 63.63 l S
+0.945 0.961 0.976 rg 36.00 46.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 52.15 Td (PRODUCTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 52.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 52.15 Td (VENTA_DETALLE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 52.15 Td (Un medicamento aparece en muchas líneas) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 46.63 m 805.89 46.63 l S
+0.796 0.835 0.882 RG 0.60 w 36.00 34.00 m 805.89 34.00 l S
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 36.00 24.00 Td (Generado el 06/12/2026 03:21 am por Documentación técnica · Entidades, atributos, relaciones y claves foráneas) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 752.07 24.00 Td (Página 1 de 3) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 9554 >>
+stream
+0.118 0.227 0.541 rg 0.00 537.28 841.89 58.00 re f
+0.961 0.769 0.000 rg 0.00 534.28 841.89 3.00 re f
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 36.00 565.28 Td (Sistema de gestión de farmacia · ER en tablas) Tj ET
+BT 1.000 1.000 1.000 rg /F2 13.00 Tf 650.59 565.28 Td (Modelo Entidad-Relación) Tj ET
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 750.86 550.28 Td (Esquema v18) Tj ET
+0.118 0.227 0.541 rg 36.00 495.28 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 502.30 Td (Origen) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 167.62 502.30 Td (Card.) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 204.98 502.30 Td (Destino) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 344.96 502.30 Td (Significado) Tj ET
+1.000 1.000 1.000 rg 36.00 478.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 483.80 Td (VENTA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 483.80 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 483.80 Td (VENTA_PAGO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 483.80 Td (Una venta se cobra con uno o varios pagos) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 478.28 m 805.89 478.28 l S
+0.945 0.961 0.976 rg 36.00 461.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 466.80 Td (METODO_PAGO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 171.87 466.80 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 204.98 466.80 Td (VENTA_PAGO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 344.96 466.80 Td (Una forma de pago se usa en muchos cobros) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 461.28 m 805.89 461.28 l S
+0.859 0.918 0.996 rg 36.00 425.28 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 425.28 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 433.25 Td (3. Entidades de soporte \(trazabilidad y configuración\)) Tj ET
+0.118 0.227 0.541 rg 36.00 401.63 769.89 17.65 re f
+BT 1.000 1.000 1.000 rg /F2 7.50 Tf 40.00 407.83 Td (Entidad) Tj ET
+BT 1.000 1.000 1.000 rg /F2 7.50 Tf 189.98 407.83 Td (Atributos principales) Tj ET
+BT 1.000 1.000 1.000 rg /F2 7.50 Tf 589.92 407.83 Td (Para qué sirve) Tj ET
+1.000 1.000 1.000 rg 36.00 386.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 391.50 Td (MOVIMIENTO_INVENTARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 391.50 Td (movimiento_id PK · tipo · cantidad · stock_anterior/nuevo · motivo · fecha · producto_id, lote_id, usuario_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 391.50 Td (Historial de todo lo que mueve el stock) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 386.63 m 805.89 386.63 l S
+0.945 0.961 0.976 rg 36.00 371.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 376.50 Td (ENTRADA_CORRECCION) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 376.50 Td (correccion_id PK · cantidad/lote/venc antes y después · motivo · movimiento_id, usuario_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 376.50 Td (Correcciones de entradas \(plazo 7 días\) con valor anterior y a…) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 371.63 m 805.89 371.63 l S
+1.000 1.000 1.000 rg 36.00 356.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 361.50 Td (STOCK_RESERVA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 361.50 Td (reserva_id PK · sesion_id · unidades · expira_en · producto_id FK) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 361.50 Td (Reserva temporal \(10 min\) entre cajeros) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 356.63 m 805.89 356.63 l S
+0.945 0.961 0.976 rg 36.00 341.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 346.50 Td (AUDITORIA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 346.50 Td (auditoria_id PK · usuario_nombre/rol · modulo · accion · resultado · ip · fecha) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 346.50 Td (Bitácora de auditoría exportable a PDF) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 341.63 m 805.89 341.63 l S
+1.000 1.000 1.000 rg 36.00 326.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 331.50 Td (CARRITO_PENDIENTE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 331.50 Td (usuario_id PK/FK · datos_carrito \(JSON\) · actualizado_en) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 331.50 Td (Carrito que sobrevive al cierre de sesión) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 326.63 m 805.89 326.63 l S
+0.945 0.961 0.976 rg 36.00 311.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 316.50 Td (CLIENTE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 316.50 Td (cliente_documento PK · nombre · compras · ultima_compra) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 316.50 Td (Directorio de clientes por cédula/RIF) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 311.63 m 805.89 311.63 l S
+1.000 1.000 1.000 rg 36.00 296.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 301.50 Td (TASA_CAMBIO_HISTORIAL) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 301.50 Td (tasa_id PK · tasa · origen · fecha) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 301.50 Td (Historial de tasas del dólar) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 296.63 m 805.89 296.63 l S
+0.945 0.961 0.976 rg 36.00 281.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 286.50 Td (CONFIGURACION) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 286.50 Td (clave PK · valor) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 286.50 Td (Parámetros del sistema \(tasa vigente, versión del esquema…\)) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 281.63 m 805.89 281.63 l S
+1.000 1.000 1.000 rg 36.00 266.63 769.89 15.00 re f
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 40.00 271.50 Td (LOGIN_ATTEMPTS) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 189.98 271.50 Td (attempt_id PK · ip · usuario · success · fecha) Tj ET
+BT 0.059 0.090 0.165 rg /F1 7.50 Tf 589.92 271.50 Td (Bloqueo anti fuerza bruta) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 266.63 m 805.89 266.63 l S
+0.859 0.918 0.996 rg 36.00 230.63 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 230.63 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 238.61 Td (4. Relaciones de soporte) Tj ET
+0.118 0.227 0.541 rg 36.00 204.63 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 211.65 Td (Origen) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 222.61 211.65 Td (Card.) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 264.97 211.65 Td (Destino) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 434.94 211.65 Td (Significado) Tj ET
+1.000 1.000 1.000 rg 36.00 187.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 193.15 Td (PRODUCTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 226.86 193.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 264.97 193.15 Td (MOVIMIENTO_INVENTARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 434.94 193.15 Td (Todo movimiento pertenece a un medicamento) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 187.63 m 805.89 187.63 l S
+0.945 0.961 0.976 rg 36.00 170.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 176.15 Td (PRODUCTO_LOTE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 226.86 176.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 264.97 176.15 Td (MOVIMIENTO_INVENTARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 434.94 176.15 Td (Y a un lote concreto) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 170.63 m 805.89 170.63 l S
+1.000 1.000 1.000 rg 36.00 153.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 159.15 Td (USUARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 226.86 159.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 264.97 159.15 Td (MOVIMIENTO_INVENTARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 434.94 159.15 Td (Quién lo ejecutó) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 153.63 m 805.89 153.63 l S
+0.945 0.961 0.976 rg 36.00 136.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 142.15 Td (MOVIMIENTO_INVENTARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 226.86 142.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 264.97 142.15 Td (ENTRADA_CORRECCION) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 434.94 142.15 Td (Una entrada puede corregirse varias veces) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 136.63 m 805.89 136.63 l S
+1.000 1.000 1.000 rg 36.00 119.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 125.15 Td (PRODUCTO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 226.86 125.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 264.97 125.15 Td (STOCK_RESERVA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 434.94 125.15 Td (Reservas temporales por medicamento) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 119.63 m 805.89 119.63 l S
+0.945 0.961 0.976 rg 36.00 102.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 108.15 Td (USUARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 226.86 108.15 Td (1:N) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 264.97 108.15 Td (AUDITORIA) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 434.94 108.15 Td (Cada acción queda a nombre de alguien) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 102.63 m 805.89 102.63 l S
+1.000 1.000 1.000 rg 36.00 85.63 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 91.15 Td (USUARIO) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 222.84 91.15 Td (1:0..1) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 264.97 91.15 Td (CARRITO_PENDIENTE) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 434.94 91.15 Td (Un carrito guardado por usuario) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 85.63 m 805.89 85.63 l S
+0.796 0.835 0.882 RG 0.60 w 36.00 34.00 m 805.89 34.00 l S
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 36.00 24.00 Td (Generado el 06/12/2026 03:21 am por Documentación técnica · Entidades, atributos, relaciones y claves foráneas) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 752.07 24.00 Td (Página 2 de 3) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4243 >>
+stream
+0.118 0.227 0.541 rg 0.00 537.28 841.89 58.00 re f
+0.961 0.769 0.000 rg 0.00 534.28 841.89 3.00 re f
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 36.00 565.28 Td (Sistema de gestión de farmacia · ER en tablas) Tj ET
+BT 1.000 1.000 1.000 rg /F2 13.00 Tf 650.59 565.28 Td (Modelo Entidad-Relación) Tj ET
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 750.86 550.28 Td (Esquema v18) Tj ET
+0.859 0.918 0.996 rg 36.00 491.28 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 491.28 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 499.25 Td (5. Claves foráneas reales del esquema) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.50 Tf 638.43 500.30 Td (las demás uniones son lógicas \(por código\)) Tj ET
+0.118 0.227 0.541 rg 36.00 465.28 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 472.30 Td (Constraint) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 199.98 472.30 Td (De -> A) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 589.92 472.30 Td (Al borrar) Tj ET
+1.000 1.000 1.000 rg 36.00 448.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 453.80 Td (producto_ibfk_1) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 199.98 453.80 Td (producto.categoria_id -> categoria.categoria_id) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 589.92 453.80 Td (Sin acción \(nada se borra\)) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 448.28 m 805.89 448.28 l S
+0.945 0.961 0.976 rg 36.00 431.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 436.80 Td (producto_ibfk_2) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 199.98 436.80 Td (producto.usuario_id -> usuario.usuario_id) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 589.92 436.80 Td (—) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 431.28 m 805.89 431.28 l S
+1.000 1.000 1.000 rg 36.00 414.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 419.80 Td (fk_lote_producto) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 199.98 419.80 Td (producto_lote.producto_id -> producto.producto_id) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 589.92 419.80 Td (ON DELETE CASCADE) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 414.28 m 805.89 414.28 l S
+0.945 0.961 0.976 rg 36.00 397.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 402.80 Td (fk_lote_departamento) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 199.98 402.80 Td (producto_lote.departamento_id -> departamentos.departamento_id) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 589.92 402.80 Td (ON DELETE SET NULL) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 397.28 m 805.89 397.28 l S
+1.000 1.000 1.000 rg 36.00 380.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 385.80 Td (venta_ibfk_1) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 199.98 385.80 Td (venta.usuario_id -> usuario.usuario_id) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 589.92 385.80 Td (—) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 380.28 m 805.89 380.28 l S
+0.945 0.961 0.976 rg 36.00 363.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 368.80 Td (venta_detalle_ibfk_1) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 199.98 368.80 Td (venta_detalle.venta_id -> venta.venta_id) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 589.92 368.80 Td (ON DELETE CASCADE) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 363.28 m 805.89 363.28 l S
+1.000 1.000 1.000 rg 36.00 346.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 351.80 Td (venta_detalle_ibfk_2) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 199.98 351.80 Td (venta_detalle.producto_id -> producto.producto_id) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 589.92 351.80 Td (—) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 346.28 m 805.89 346.28 l S
+0.945 0.961 0.976 rg 36.00 329.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 334.80 Td (fk_reserva_producto) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 199.98 334.80 Td (stock_reserva.producto_id -> producto.producto_id) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 589.92 334.80 Td (ON DELETE CASCADE \(v18\)) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 329.28 m 805.89 329.28 l S
+0.796 0.835 0.882 RG 0.60 w 36.00 34.00 m 805.89 34.00 l S
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 36.00 24.00 Td (Generado el 06/12/2026 03:21 am por Documentación técnica · Entidades, atributos, relaciones y claves foráneas) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 752.07 24.00 Td (Página 3 de 3) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000420 00000 n 
+0000000562 00000 n 
+0000011296 00000 n 
+0000011438 00000 n 
+0000021044 00000 n 
+0000021188 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R /Info 5 0 R >>
+startxref
+25484
+%%EOF

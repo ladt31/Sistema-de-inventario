@@ -1,0 +1,15 @@
+# Archivos de Docker: no se sirven por la web (traen claves por defecto)
+<FilesMatch "^(Dockerfile|docker-compose\.yml|\.env.*|\.dockerignore)$">
+    Require all denied
+</FilesMatch>
+
+# Archivos internos que no deben servirse por la web
+<FilesMatch "\.(phar|lock|dist)$">
+    Require all denied
+</FilesMatch>
+
+# Mantener las URLs públicas históricas mientras el código vive en carpetas.
+RewriteEngine On
+RewriteRule ^(auth|ventas)/ - [F,L]
+RewriteRule ^(login|logout|register|forgot_password)\.php$ index.php?_pagina=$1 [QSA,L]
+RewriteRule ^ticket\.php$ index.php?_pagina=ticket [QSA,L]

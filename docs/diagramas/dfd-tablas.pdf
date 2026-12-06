@@ -1,0 +1,347 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Title (Diagrama de Flujo de Datos) /CreationDate (D:20261206032137) >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 8317 >>
+stream
+0.118 0.227 0.541 rg 0.00 537.28 841.89 58.00 re f
+0.961 0.769 0.000 rg 0.00 534.28 841.89 3.00 re f
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 36.00 565.28 Td (Sistema de gestión de farmacia · DFD en tablas) Tj ET
+BT 1.000 1.000 1.000 rg /F2 13.00 Tf 634.68 565.28 Td (Diagrama de Flujo de Datos) Tj ET
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 750.86 550.28 Td (Esquema v18) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 36.00 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 40.00 501.48 Td (ENTIDADES EXTERNAS) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 40.00 478.68 Td (6) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 191.58 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 195.58 501.48 Td (PROCESOS) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 195.58 478.68 Td (6) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 347.16 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 351.16 501.48 Td (ALMACENES DE DATOS) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 351.16 478.68 Td (6) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 502.73 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 506.73 501.48 Td (NIVEL 0) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 506.73 478.68 Td (Contexto) Tj ET
+1.000 1.000 1.000 rg 0.796 0.835 0.882 RG 0.6 w 658.31 469.28 147.58 46.00 re B
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 662.31 501.48 Td (NIVEL 1) Tj ET
+BT 0.118 0.227 0.541 rg /F2 16.00 Tf 662.31 478.68 Td (Procesos) Tj ET
+0.859 0.918 0.996 rg 36.00 433.28 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 433.28 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 441.25 Td (1. Entidades externas \(nivel 0\)) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.50 Tf 676.23 442.30 Td (quién se relaciona con el sistema) Tj ET
+0.118 0.227 0.541 rg 36.00 407.28 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 414.30 Td (Entidad externa) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 169.98 414.30 Td (Qué envía al sistema) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 489.94 414.30 Td (Qué recibe del sistema) Tj ET
+1.000 1.000 1.000 rg 36.00 390.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 395.80 Td (Vendedor / Cajero) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 169.98 395.80 Td (Credenciales, ventas \(carrito y pagos\), consultas de stock) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 489.94 395.80 Td (Ticket, stock vendible, precios del día) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 390.28 m 805.89 390.28 l S
+0.945 0.961 0.976 rg 36.00 373.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 378.80 Td (Administrador) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 169.98 378.80 Td (Usuarios, precios, tasas, configuración, bajas con motivo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 489.94 378.80 Td (KPIs de ventas, alertas de stock, bitácora, reportes PDF) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 373.28 m 805.89 373.28 l S
+1.000 1.000 1.000 rg 36.00 356.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 361.80 Td (Agregador) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 169.98 361.80 Td (Entradas de mercancía, traslados, categorías) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 489.94 361.80 Td (Alertas de stock, estado de lotes) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 356.28 m 805.89 356.28 l S
+0.945 0.961 0.976 rg 36.00 339.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 344.80 Td (Auditor / Ente de control) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 169.98 344.80 Td (Filtros de consulta de la bitácora) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 489.94 344.80 Td (Bitácora filtrada + PDF fiel a lo filtrado) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 339.28 m 805.89 339.28 l S
+1.000 1.000 1.000 rg 36.00 322.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 327.80 Td (Cliente) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 169.98 327.80 Td (Cédula/RIF y nombre \(para la factura\)) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 489.94 327.80 Td (Factura / ticket) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 322.28 m 805.89 322.28 l S
+0.945 0.961 0.976 rg 36.00 305.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 310.80 Td (BCV \(fuente externa\)) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 169.98 310.80 Td (Tasa oficial del día) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 489.94 310.80 Td (—) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 305.28 m 805.89 305.28 l S
+0.859 0.918 0.996 rg 36.00 269.28 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 269.28 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 277.25 Td (2. Procesos \(nivel 1\)) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.50 Tf 615.26 278.30 Td (qué hace cada proceso y dónde vive en el código) Tj ET
+0.118 0.227 0.541 rg 36.00 243.28 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 44.33 250.30 Td (N°) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 68.00 250.30 Td (Proceso) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 212.98 250.30 Td (Qué hace) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 562.93 250.30 Td (Archivos reales) Tj ET
+1.000 1.000 1.000 rg 36.00 226.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 44.09 231.80 Td (1.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 68.00 231.80 Td (Autenticación y acceso) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 212.98 231.80 Td (Verifica credenciales \(bcrypt\), bloquea por intentos fallidos y crea la sesión con el rol) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 562.93 231.80 Td (login.php · config/auth.php) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 226.28 m 805.89 226.28 l S
+0.945 0.961 0.976 rg 36.00 209.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 44.09 214.80 Td (2.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 68.00 214.80 Td (Gestión de catálogo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 212.98 214.80 Td (CRUD lógico de medicamentos, categorías y productores \(se desactivan, no se borran\)) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 562.93 214.80 Td (vistas/productos · php/producto_* · modulo/) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 209.28 m 805.89 209.28 l S
+1.000 1.000 1.000 rg 36.00 192.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 44.09 197.80 Td (3.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 68.00 197.80 Td (Gestión de inventario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 212.98 197.80 Td (Entradas al almacén, traslados entre lugares, correcciones \(plazo 7 días\), bajas de lote) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 562.93 197.80 Td (asignaciones · php/lote_* · config/inventario.php) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 192.28 m 805.89 192.28 l S
+0.945 0.961 0.976 rg 36.00 175.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 44.09 180.80 Td (4.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 68.00 180.80 Td (Punto de venta) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 212.98 180.80 Td (Carrito -> cobro con pagos mixtos; descuenta FEFO del estante con bloqueo; reserva 10…) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 562.93 180.80 Td (carrito.php · pago.php · venta_procesar.php) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 175.28 m 805.89 175.28 l S
+1.000 1.000 1.000 rg 36.00 158.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 44.09 163.80 Td (5.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 68.00 163.80 Td (Tasación y configuración) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 212.98 163.80 Td (Tasa del día \(BCV cada 12 h o manual\), formas de pago y datos fiscales) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 562.93 163.80 Td (tasacion.php · configuracion.php) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 158.28 m 805.89 158.28 l S
+0.945 0.961 0.976 rg 36.00 141.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 44.09 146.80 Td (6.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 68.00 146.80 Td (Auditoría y reportes) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 212.98 146.80 Td (Registra cada evento \(quién, qué, cuándo, IP, resultado\) y genera los PDF) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 562.93 146.80 Td (config/auditoria.php · php/*_pdf.php) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 141.28 m 805.89 141.28 l S
+0.796 0.835 0.882 RG 0.60 w 36.00 34.00 m 805.89 34.00 l S
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 36.00 24.00 Td (Generado el 06/12/2026 03:21 am por Documentación técnica · DFD nivel 0 y nivel 1 en formato tabular) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 752.07 24.00 Td (Página 1 de 3) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 9469 >>
+stream
+0.118 0.227 0.541 rg 0.00 537.28 841.89 58.00 re f
+0.961 0.769 0.000 rg 0.00 534.28 841.89 3.00 re f
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 36.00 565.28 Td (Sistema de gestión de farmacia · DFD en tablas) Tj ET
+BT 1.000 1.000 1.000 rg /F2 13.00 Tf 634.68 565.28 Td (Diagrama de Flujo de Datos) Tj ET
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 750.86 550.28 Td (Esquema v18) Tj ET
+0.859 0.918 0.996 rg 36.00 491.28 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 491.28 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 499.25 Td (3. Almacenes de datos) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.50 Tf 651.21 500.30 Td (los cilindros del DFD y sus tablas reales) Tj ET
+0.118 0.227 0.541 rg 36.00 465.28 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 472.30 Td (Almacén) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 149.98 472.30 Td (Contenido) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 479.94 472.30 Td (Tablas reales) Tj ET
+1.000 1.000 1.000 rg 36.00 448.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 453.80 Td (D1 · Usuarios) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 149.98 453.80 Td (Cuentas, permisos e intentos de acceso) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 479.94 453.80 Td (usuario, roles, login_attempts) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 448.28 m 805.89 448.28 l S
+0.945 0.961 0.976 rg 36.00 431.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 436.80 Td (D2 · Catálogo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 149.98 436.80 Td (Qué se vende y su clasificación) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 479.94 436.80 Td (producto, categoria, productores) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 431.28 m 805.89 431.28 l S
+1.000 1.000 1.000 rg 36.00 414.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 419.80 Td (D3 · Inventario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 149.98 419.80 Td (Cuánto hay, dónde está y qué se movió) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 479.94 419.80 Td (producto_lote, movimiento_inventario, stock_reserva, entrada_correccion) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 414.28 m 805.89 414.28 l S
+0.945 0.961 0.976 rg 36.00 397.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 402.80 Td (D4 · Ventas) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 149.98 402.80 Td (Ventas, líneas, pagos y clientes) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 479.94 402.80 Td (venta, venta_detalle, venta_pago, clientes) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 397.28 m 805.89 397.28 l S
+1.000 1.000 1.000 rg 36.00 380.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 385.80 Td (D5 · Configuración) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 149.98 385.80 Td (Tasas, formas de pago y parámetros) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 479.94 385.80 Td (tasa_cambio_historial, metodo_pago, configuracion) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 380.28 m 805.89 380.28 l S
+0.945 0.961 0.976 rg 36.00 363.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 368.80 Td (D6 · Bitácora) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 149.98 368.80 Td (Constancia de todas las acciones) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 479.94 368.80 Td (auditoria) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 363.28 m 805.89 363.28 l S
+0.859 0.918 0.996 rg 36.00 327.28 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 327.28 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 335.25 Td (4. Flujos de datos principales) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.50 Tf 670.54 336.30 Td (origen -> destino y qué datos viajan) Tj ET
+0.118 0.227 0.541 rg 36.00 301.28 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 308.30 Td (Origen) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 159.98 308.30 Td (Destino) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 279.97 308.30 Td (Datos que viajan) Tj ET
+1.000 1.000 1.000 rg 36.00 284.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 289.80 Td (Usuario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 289.80 Td (1.0 Autenticación) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 289.80 Td (Credenciales \(usuario y contraseña\)) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 284.28 m 805.89 284.28 l S
+0.945 0.961 0.976 rg 36.00 267.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 272.80 Td (1.0 Autenticación) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 272.80 Td (Usuario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 272.80 Td (Sesión iniciada y rol asignado) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 267.28 m 805.89 267.28 l S
+1.000 1.000 1.000 rg 36.00 250.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 255.80 Td (1.0 <-> D1) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 255.80 Td (Usuarios) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 255.80 Td (Validación de credenciales y registro de intentos) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 250.28 m 805.89 250.28 l S
+0.945 0.961 0.976 rg 36.00 233.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 238.80 Td (Usuario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 238.80 Td (2.0 Catálogo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 238.80 Td (Medicamentos, categorías, bajas con motivo) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 233.28 m 805.89 233.28 l S
+1.000 1.000 1.000 rg 36.00 216.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 221.80 Td (2.0 <-> D2) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 221.80 Td (Catálogo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 221.80 Td (CRUD lógico: desactivar, nunca borrar) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 216.28 m 805.89 216.28 l S
+0.945 0.961 0.976 rg 36.00 199.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 204.80 Td (Usuario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 204.80 Td (3.0 Inventario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 204.80 Td (Entradas, traslados y correcciones \(plazo 7 días\)) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 199.28 m 805.89 199.28 l S
+1.000 1.000 1.000 rg 36.00 182.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 187.80 Td (3.0 <-> D3) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 187.80 Td (Inventario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 187.80 Td (Lotes FEFO, movimientos y reservas temporales) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 182.28 m 805.89 182.28 l S
+0.945 0.961 0.976 rg 36.00 165.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 170.80 Td (3.0 Inventario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 170.80 Td (2.0 Catálogo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 170.80 Td (Stock por lote y por lugar \(almacén/estante\)) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 165.28 m 805.89 165.28 l S
+1.000 1.000 1.000 rg 36.00 148.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 153.80 Td (Usuario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 153.80 Td (4.0 Punto de venta) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 153.80 Td (Carrito, datos del cliente y pagos mixtos) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 148.28 m 805.89 148.28 l S
+0.945 0.961 0.976 rg 36.00 131.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 136.80 Td (4.0 <-> 3.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 136.80 Td (Inventario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 136.80 Td (Stock vendible \(FEFO\) y reserva temporal de 10 min) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 131.28 m 805.89 131.28 l S
+1.000 1.000 1.000 rg 36.00 114.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 119.80 Td (4.0 Punto de venta) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 119.80 Td (D4 Ventas) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 119.80 Td (Venta + líneas + pagos + cliente) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 114.28 m 805.89 114.28 l S
+0.945 0.961 0.976 rg 36.00 97.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 102.80 Td (4.0 Punto de venta) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 102.80 Td (Usuario) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 102.80 Td (Ticket de la venta) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 97.28 m 805.89 97.28 l S
+1.000 1.000 1.000 rg 36.00 80.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 85.80 Td (BCV -> 5.0 -> 4.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 85.80 Td (Tasación) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 85.80 Td (Tasa oficial del día aplicada al cobro) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 80.28 m 805.89 80.28 l S
+0.945 0.961 0.976 rg 36.00 63.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 68.80 Td (5.0 <-> D5) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 68.80 Td (Configuración) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 68.80 Td (Tasas, formas de pago y datos fiscales) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 63.28 m 805.89 63.28 l S
+1.000 1.000 1.000 rg 36.00 46.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 51.80 Td (1.0 – 5.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 51.80 Td (6.0 Auditoría) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 51.80 Td (Eventos: quién, qué, cuándo, IP y resultado) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 46.28 m 805.89 46.28 l S
+0.796 0.835 0.882 RG 0.60 w 36.00 34.00 m 805.89 34.00 l S
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 36.00 24.00 Td (Generado el 06/12/2026 03:21 am por Documentación técnica · DFD nivel 0 y nivel 1 en formato tabular) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 752.07 24.00 Td (Página 2 de 3) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 3606 >>
+stream
+0.118 0.227 0.541 rg 0.00 537.28 841.89 58.00 re f
+0.961 0.769 0.000 rg 0.00 534.28 841.89 3.00 re f
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 36.00 565.28 Td (Sistema de gestión de farmacia · DFD en tablas) Tj ET
+BT 1.000 1.000 1.000 rg /F2 13.00 Tf 634.68 565.28 Td (Diagrama de Flujo de Datos) Tj ET
+BT 0.749 0.859 0.996 rg /F1 9.00 Tf 750.86 550.28 Td (Esquema v18) Tj ET
+0.118 0.227 0.541 rg 36.00 495.28 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 502.30 Td (Origen) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 159.98 502.30 Td (Destino) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 279.97 502.30 Td (Datos que viajan) Tj ET
+0.945 0.961 0.976 rg 36.00 478.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 483.80 Td (6.0 <-> D6) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 483.80 Td (Bitácora) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 483.80 Td (Escritura y consulta de la bitácora) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 478.28 m 805.89 478.28 l S
+1.000 1.000 1.000 rg 36.00 461.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 466.80 Td (Auditor <-> 6.0) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 159.98 466.80 Td (Reportes) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 279.97 466.80 Td (Filtros de consulta / bitácora + PDF fiel a lo filtrado) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 461.28 m 805.89 461.28 l S
+0.859 0.918 0.996 rg 36.00 425.28 769.89 24.00 re f
+0.118 0.227 0.541 rg 36.00 425.28 4.00 24.00 re f
+BT 0.118 0.227 0.541 rg /F2 11.50 Tf 46.00 433.25 Td (5. Símbolos usados en el DFD) Tj ET
+0.118 0.227 0.541 rg 36.00 399.28 769.89 20.00 re f
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 40.00 406.30 Td (Símbolo) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 189.98 406.30 Td (Significado) Tj ET
+BT 1.000 1.000 1.000 rg /F2 8.50 Tf 499.93 406.30 Td (Ejemplo en el proyecto) Tj ET
+1.000 1.000 1.000 rg 36.00 382.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 387.80 Td (Rectángulo) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 189.98 387.80 Td (Entidad externa \(persona o sistema fuera del alcance\)) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 499.93 387.80 Td (Vendedor, BCV) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 382.28 m 805.89 382.28 l S
+0.945 0.961 0.976 rg 36.00 365.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 370.80 Td (Rectángulo numerado) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 189.98 370.80 Td (Proceso \(transforma datos\)) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 499.93 370.80 Td (4.0 Punto de venta) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 365.28 m 805.89 365.28 l S
+1.000 1.000 1.000 rg 36.00 348.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 353.80 Td (Cilindro) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 189.98 353.80 Td (Almacén de datos \(tablas de la BD\)) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 499.93 353.80 Td (D3 · Inventario) Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 348.28 m 805.89 348.28 l S
+0.945 0.961 0.976 rg 36.00 331.28 769.89 17.00 re f
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 40.00 336.80 Td (Flecha etiquetada) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 189.98 336.80 Td (Flujo de datos \(qué viaja\)) Tj ET
+BT 0.059 0.090 0.165 rg /F1 8.50 Tf 499.93 336.80 Td («stock vendible \(FEFO\) · reserva 10 min») Tj ET
+0.886 0.910 0.941 RG 0.40 w 36.00 331.28 m 805.89 331.28 l S
+0.796 0.835 0.882 RG 0.60 w 36.00 34.00 m 805.89 34.00 l S
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 36.00 24.00 Td (Generado el 06/12/2026 03:21 am por Documentación técnica · DFD nivel 0 y nivel 1 en formato tabular) Tj ET
+BT 0.392 0.455 0.545 rg /F1 8.00 Tf 752.07 24.00 Td (Página 3 de 3) Tj ET
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000423 00000 n 
+0000000565 00000 n 
+0000008934 00000 n 
+0000009076 00000 n 
+0000018597 00000 n 
+0000018741 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R /Info 5 0 R >>
+startxref
+22400
+%%EOF

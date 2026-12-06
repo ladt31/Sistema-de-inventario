@@ -1,0 +1,75 @@
+# ============================================================
+#  Farma Descuento — sistema completo en Docker
+#
+#    docker compose up -d --build
+#
+#  Sistema:     http://localhost:8080/farmadescuento/
+#  phpMyAdmin:  http://localhost:8081/
+#
+#  La primera vez, MariaDB crea la base y carga sql/farmacia.sql.
+#  Los datos y las fotos quedan en volúmenes de Docker: sobreviven a
+#  "docker compose down" (solo "down -v" los borra).
+#
+#  Claves y puertos: copia .env.example como .env y cámbialos ahí.
+# ============================================================
+name: farmadescuento
+
+services:
+  db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-farma_root_2026}
+      MARIADB_DATABASE: farmacia
+      MARIADB_USER: ${DB_USER:-farma}
+      MARIADB_PASSWORD: ${DB_PASSWORD:-farma_2026}
+      TZ: America/Caracas
+    # Mismo modo SQL que XAMPP y textos en UTF-8
+    command:
+      - --sql-mode=NO_ZERO_IN_DATE,NO_ZERO_DATE,NO_ENGINE_SUBSTITUTION
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    volumes:
+      - fd_datos:/var/lib/mysql
+      - ./sql/farmacia.sql:/docker-entrypoint-initdb.d/01_farmacia.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  app:
+    build: .
+    image: farmadescuento-app:latest
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_NAME: farmacia
+      DB_USER: ${DB_USER:-farma}
+      DB_PASS: ${DB_PASSWORD:-farma_2026}
+      TZ: America/Caracas
+    ports:
+      - "${APP_PORT:-8080}:80"
+    volumes:
+      # Fotos de productos: se guardan fuera de la imagen
+      - fd_imagenes:/var/www/html/farmadescuento/img/productos
+
+  phpmyadmin:
+    image: phpmyadmin:5.2
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PMA_HOST: db
+      UPLOAD_LIMIT: 64M
+    ports:
+      - "${PMA_PORT:-8081}:80"
+
+volumes:
+  fd_datos:
+  fd_imagenes:
